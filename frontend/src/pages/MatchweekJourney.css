@@ -1,0 +1,11 @@
+.matchweek-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.empty-message {
+  color: var(--color-text-muted);
+  text-align: center;
+  padding: 3rem 0;
+}

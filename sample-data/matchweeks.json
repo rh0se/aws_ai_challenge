@@ -1,0 +1,38 @@
+[
+  {
+    "matchweek": 1,
+    "matches": [
+      { "homeTeam": "Bayern Munich",    "awayTeam": "Werder Bremen",    "homeScore": 4, "awayScore": 0 },
+      { "homeTeam": "Borussia Dortmund","awayTeam": "Bayer Leverkusen", "homeScore": 2, "awayScore": 2 }
+    ],
+    "standoutMoment": "Harry Kane opened his Bundesliga account with a hat-trick on his debut, setting the tone for a record-breaking season.",
+    "topPerformer": { "name": "Harry Kane", "stat": "goals", "value": 3 }
+  },
+  {
+    "matchweek": 2,
+    "matches": [
+      { "homeTeam": "RB Leipzig",       "awayTeam": "Bayern Munich",    "homeScore": 1, "awayScore": 3 },
+      { "homeTeam": "Bayer Leverkusen", "awayTeam": "Hoffenheim",       "homeScore": 3, "awayScore": 0 }
+    ],
+    "standoutMoment": "Florian Wirtz produced a masterclass at the BayArena, scoring and assisting twice as Leverkusen cruised to victory.",
+    "topPerformer": { "name": "Florian Wirtz", "stat": "goal contributions", "value": 2 }
+  },
+  {
+    "matchweek": 3,
+    "matches": [
+      { "homeTeam": "Bayern Munich",    "awayTeam": "Borussia Dortmund","homeScore": 4, "awayScore": 0 },
+      { "homeTeam": "Stuttgart",        "awayTeam": "RB Leipzig",       "homeScore": 2, "awayScore": 3 }
+    ],
+    "standoutMoment": "Der Klassiker ended in a Bayern rout — Kane scored twice and Sané added a stunning long-range effort.",
+    "topPerformer": { "name": "Harry Kane", "stat": "goals", "value": 2 }
+  },
+  {
+    "matchweek": 34,
+    "matches": [
+      { "homeTeam": "Bayer Leverkusen", "awayTeam": "Augsburg",   "homeScore": 2, "awayScore": 1 },
+      { "homeTeam": "Bayern Munich",    "awayTeam": "Hoffenheim",  "homeScore": 5, "awayScore": 1 }
+    ],
+    "standoutMoment": "Bayer Leverkusen clinched an unbeaten Bundesliga title — the first in the league's history — on the final matchweek.",
+    "topPerformer": { "name": "Granit Xhaka", "stat": "assists", "value": 1 }
+  }
+]

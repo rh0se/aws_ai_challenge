@@ -1,0 +1,7 @@
+[
+  { "name": "Harry Kane",       "goals": 36, "assists": 8  },
+  { "name": "Leroy Sané",       "goals": 12, "assists": 14 },
+  { "name": "Florian Wirtz",    "goals": 11, "assists": 11 },
+  { "name": "Serhou Guirassy",  "goals": 28, "assists": 5  },
+  { "name": "Granit Xhaka",     "goals": 8,  "assists": 12 }
+]

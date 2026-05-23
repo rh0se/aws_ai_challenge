@@ -1,0 +1,10 @@
+[
+  { "matchweek": 1,  "homeTeam": "Bayern Munich",    "awayTeam": "Werder Bremen",    "homeScore": 4, "awayScore": 0 },
+  { "matchweek": 1,  "homeTeam": "Borussia Dortmund","awayTeam": "Bayer Leverkusen", "homeScore": 2, "awayScore": 2 },
+  { "matchweek": 2,  "homeTeam": "RB Leipzig",        "awayTeam": "Bayern Munich",    "homeScore": 1, "awayScore": 3 },
+  { "matchweek": 2,  "homeTeam": "Bayer Leverkusen",  "awayTeam": "Hoffenheim",       "homeScore": 3, "awayScore": 0 },
+  { "matchweek": 3,  "homeTeam": "Bayern Munich",    "awayTeam": "Borussia Dortmund","homeScore": 4, "awayScore": 0 },
+  { "matchweek": 3,  "homeTeam": "Stuttgart",         "awayTeam": "RB Leipzig",       "homeScore": 2, "awayScore": 3 },
+  { "matchweek": 34, "homeTeam": "Bayer Leverkusen",  "awayTeam": "Augsburg",         "homeScore": 2, "awayScore": 1 },
+  { "matchweek": 34, "homeTeam": "Bayern Munich",    "awayTeam": "Hoffenheim",       "homeScore": 5, "awayScore": 1 }
+]
